@@ -1,0 +1,40 @@
+h1 {
+  color: gray;
+  font-size: 50px;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+}
+
+/* START BELOW THIS LINE */
+@media (max-width: 800px) {
+    body {
+    background-color: navy;
+}
+}
+@media (max-width: 600px) {
+    body {
+    background-color: orange;
+    }
+  }
+@media (max-width: 600px) {
+  #One {
+  border-width: 10px;
+  border-style: dotted;
+  border-color: gray;
+  }
+}
+@media (min-width: 900px) , (min-height: 500px) {
+#Two{
+  border-top: 10px solid gray;
+}
+}
+@media (orientation: portrait) {
+    body {
+  display: flex;
+  flex-direction: row; 
+  text-align: center;
+    }
+  }
